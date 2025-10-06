@@ -1,2 +1,2 @@
-# Sahayika
+# chatbot
 Bangla chatbot
